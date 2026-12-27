@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: free-proxy
-  version: "1.3.1"
+  version: "1.3.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/free_proxy-${{ version }}.tar.gz
-  sha256: 7ba89972ac2e0888a6c3b3e603a7b8a0f097c562532558745734c2bf06d988ff
+  sha256: 386708ce6d17e33624a6c008d7e97c59e99a7c70ce10cfbf2a412268975bdaac
 
 build:
   number: 0
